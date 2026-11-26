@@ -5,6 +5,14 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
+# arqonnect.site / www.arqonnect.site are retired mirrors.
+# Force every path to the live Amplify site so Google only indexes one origin.
+[[redirects]]
+  from = "/*"
+  to = "https://www.arqonnect.io/:splat"
+  status = 301
+  force = true
+
 # Security headers (SEO audit §2.5). CSP allows GA4, Ahrefs, Google Fonts, and Cal.com embeds.
 [[headers]]
   for = "/*"
