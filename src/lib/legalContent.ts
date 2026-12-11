@@ -802,7 +802,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
       },
       {
         type: "p",
-        text: "https://api.arqonnect.io/data-deletion/callback",
+        text: "https://api.arqonnect.io/api/v1/data-deletion-callback",
       },
       {
         type: "p",
